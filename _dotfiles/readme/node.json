@@ -35,17 +35,25 @@
       "description": "Front group a_Companies (split from front-projects, #1072)"
     },
     {
-      "code": "6.2.0",
-      "name": "DuckPeng-___",
-      "url": "https://github.com/diegonmarcos/DuckPeng-___",
+      "code": "6.1.1.2",
+      "name": "projects-pub-all",
+      "url": "https://github.com/diegonmarcos/projects-pub-all",
       "visibility": "public",
-      "kind": "hub",
-      "description": "DuckPeng — hub: CG, Cloud and LeafY"
+      "kind": "repo",
+      "description": "Public Pages scaffold: every root folder with dist/ deploys on push (so far only the hello-site example)."
     },
     {
-      "code": "6.3.1.1",
-      "name": "Projects-Library-KG",
-      "url": "https://github.com/diegonmarcos/Projects-Library-KG",
+      "code": "6.1.1.3",
+      "name": "project-pvt-all",
+      "url": "https://github.com/diegonmarcos/project-pvt-all",
+      "visibility": "private",
+      "kind": "repo",
+      "description": "Private web-server scaffold: index generator and Node static server (so far only the hello-app example)."
+    },
+    {
+      "code": "6.2.1.1",
+      "name": "lib-chronos",
+      "url": "https://github.com/diegonmarcos/lib-chronos",
       "visibility": "public",
       "kind": "repo",
       "description": "Library knowledge graph: saved-collections board (served by Cloud KG Store Me) and the Chronos site"
